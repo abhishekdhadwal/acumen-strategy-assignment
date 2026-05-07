@@ -1,0 +1,233 @@
+[
+  {
+    "customer_id": "C001",
+    "first_name": "John",
+    "last_name": "Doe",
+    "email": "john.doe@example.com",
+    "phone": "123-456-7890",
+    "address": "123 Elm St, Springfield",
+    "date_of_birth": "1985-01-15",
+    "account_balance": 1500.50,
+    "created_at": "2023-01-01T10:00:00Z"
+  },
+  {
+    "customer_id": "C002",
+    "first_name": "Jane",
+    "last_name": "Smith",
+    "email": "jane.smith@example.com",
+    "phone": "234-567-8901",
+    "address": "456 Oak St, Springfield",
+    "date_of_birth": "1990-05-20",
+    "account_balance": 2500.75,
+    "created_at": "2023-01-05T12:00:00Z"
+  },
+  {
+    "customer_id": "C003",
+    "first_name": "Alice",
+    "last_name": "Johnson",
+    "email": "alice.j@example.com",
+    "phone": "345-678-9012",
+    "address": "789 Pine St, Springfield",
+    "date_of_birth": "1988-11-30",
+    "account_balance": 3200.00,
+    "created_at": "2023-02-10T09:30:00Z"
+  },
+  {
+    "customer_id": "C004",
+    "first_name": "Bob",
+    "last_name": "Brown",
+    "email": "bob.brown@example.com",
+    "phone": "456-789-0123",
+    "address": "101 Maple Ave, Riverton",
+    "date_of_birth": "1975-03-12",
+    "account_balance": 500.25,
+    "created_at": "2023-02-15T14:20:00Z"
+  },
+  {
+    "customer_id": "C005",
+    "first_name": "Charlie",
+    "last_name": "Davis",
+    "email": "charlie.d@example.com",
+    "phone": "567-890-1234",
+    "address": "202 Birch Ln, Riverton",
+    "date_of_birth": "1995-07-08",
+    "account_balance": 4500.00,
+    "created_at": "2023-03-01T11:45:00Z"
+  },
+  {
+    "customer_id": "C006",
+    "first_name": "Diana",
+    "last_name": "Miller",
+    "email": "diana.m@example.com",
+    "phone": "678-901-2345",
+    "address": "303 Cedar Dr, Riverton",
+    "date_of_birth": "1982-12-25",
+    "account_balance": 1200.10,
+    "created_at": "2023-03-10T16:00:00Z"
+  },
+  {
+    "customer_id": "C007",
+    "first_name": "Edward",
+    "last_name": "Wilson",
+    "email": "edward.w@example.com",
+    "phone": "789-012-3456",
+    "address": "404 Walnut St, Hilltown",
+    "date_of_birth": "1970-09-14",
+    "account_balance": 890.40,
+    "created_at": "2023-04-05T08:15:00Z"
+  },
+  {
+    "customer_id": "C008",
+    "first_name": "Fiona",
+    "last_name": "Moore",
+    "email": "fiona.m@example.com",
+    "phone": "890-123-4567",
+    "address": "505 Cherry Ct, Hilltown",
+    "date_of_birth": "1992-04-18",
+    "account_balance": 6700.80,
+    "created_at": "2023-04-12T10:50:00Z"
+  },
+  {
+    "customer_id": "C009",
+    "first_name": "George",
+    "last_name": "Taylor",
+    "email": "george.t@example.com",
+    "phone": "901-234-5678",
+    "address": "606 Aspen Rd, Hilltown",
+    "date_of_birth": "1980-06-05",
+    "account_balance": 2100.20,
+    "created_at": "2023-05-01T13:30:00Z"
+  },
+  {
+    "customer_id": "C010",
+    "first_name": "Hannah",
+    "last_name": "Anderson",
+    "email": "hannah.a@example.com",
+    "phone": "012-345-6789",
+    "address": "707 Poplar Blvd, Laketown",
+    "date_of_birth": "1987-02-28",
+    "account_balance": 3400.60,
+    "created_at": "2023-05-20T15:10:00Z"
+  },
+  {
+    "customer_id": "C011",
+    "first_name": "Ian",
+    "last_name": "Thomas",
+    "email": "ian.t@example.com",
+    "phone": "123-234-3456",
+    "address": "808 Willow Way, Laketown",
+    "date_of_birth": "1993-10-12",
+    "account_balance": 1800.00,
+    "created_at": "2023-06-01T09:00:00Z"
+  },
+  {
+    "customer_id": "C012",
+    "first_name": "Julia",
+    "last_name": "Jackson",
+    "email": "julia.j@example.com",
+    "phone": "234-345-4567",
+    "address": "909 Juniper St, Laketown",
+    "date_of_birth": "1984-08-22",
+    "account_balance": 5600.30,
+    "created_at": "2023-06-15T11:20:00Z"
+  },
+  {
+    "customer_id": "C013",
+    "first_name": "Kevin",
+    "last_name": "White",
+    "email": "kevin.w@example.com",
+    "phone": "345-456-5678",
+    "address": "111 Spruce Ln, Oaktown",
+    "date_of_birth": "1978-12-01",
+    "account_balance": 400.50,
+    "created_at": "2023-07-01T14:45:00Z"
+  },
+  {
+    "customer_id": "C014",
+    "first_name": "Laura",
+    "last_name": "Harris",
+    "email": "laura.h@example.com",
+    "phone": "456-567-6789",
+    "address": "222 Hemlock Rd, Oaktown",
+    "date_of_birth": "1991-03-17",
+    "account_balance": 2900.90,
+    "created_at": "2023-07-10T16:30:00Z"
+  },
+  {
+    "customer_id": "C015",
+    "first_name": "Mike",
+    "last_name": "Martin",
+    "email": "mike.m@example.com",
+    "phone": "567-678-7890",
+    "address": "333 Fir Cir, Oaktown",
+    "date_of_birth": "1986-05-14",
+    "account_balance": 7200.00,
+    "created_at": "2023-08-05T10:15:00Z"
+  },
+  {
+    "customer_id": "C016",
+    "first_name": "Nina",
+    "last_name": "Thompson",
+    "email": "nina.t@example.com",
+    "phone": "678-789-8901",
+    "address": "444 Cypress St, Mapletown",
+    "date_of_birth": "1994-09-09",
+    "account_balance": 1100.45,
+    "created_at": "2023-08-20T12:40:00Z"
+  },
+  {
+    "customer_id": "C017",
+    "first_name": "Oscar",
+    "last_name": "Garcia",
+    "email": "oscar.g@example.com",
+    "phone": "789-890-9012",
+    "address": "555 Sycamore Ave, Mapletown",
+    "date_of_birth": "1972-11-20",
+    "account_balance": 3100.60,
+    "created_at": "2023-09-01T08:55:00Z"
+  },
+  {
+    "customer_id": "C018",
+    "first_name": "Paula",
+    "last_name": "Martinez",
+    "email": "paula.m@example.com",
+    "phone": "890-901-0123",
+    "address": "666 Redwood Dr, Mapletown",
+    "date_of_birth": "1989-07-04",
+    "account_balance": 4800.25,
+    "created_at": "2023-09-15T15:20:00Z"
+  },
+  {
+    "customer_id": "C019",
+    "first_name": "Quinn",
+    "last_name": "Robinson",
+    "email": "quinn.r@example.com",
+    "phone": "901-012-1234",
+    "address": "777 Magnolia Ln, Seaview",
+    "date_of_birth": "1996-01-25",
+    "account_balance": 950.75,
+    "created_at": "2023-10-01T11:10:00Z"
+  },
+  {
+    "customer_id": "C020",
+    "first_name": "Rachel",
+    "last_name": "Clark",
+    "email": "rachel.c@example.com",
+    "phone": "012-123-2345",
+    "address": "888 Palm St, Seaview",
+    "date_of_birth": "1983-04-30",
+    "account_balance": 6200.10,
+    "created_at": "2023-10-10T14:40:00Z"
+  },
+  {
+    "customer_id": "C021",
+    "first_name": "Steve",
+    "last_name": "Lewis",
+    "email": "steve.l@example.com",
+    "phone": "123-345-5678",
+    "address": "999 Shoreline Dr, Seaview",
+    "date_of_birth": "1977-08-12",
+    "account_balance": 2300.50,
+    "created_at": "2023-11-05T09:50:00Z"
+  }
+]
